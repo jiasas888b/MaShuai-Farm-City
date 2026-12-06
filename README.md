@@ -79,9 +79,10 @@ made in Godot 4 this is a open world City game is alpha test version now
 ### developer
 jiasas888b(model,script),gvm-SM2（prisma3d model maker）
 
-itch.io too https://jiasas888.itch.io/mashuai-farm-2
+Game on itch: https://jiasas888.itch.io/mashuai-farm-2
 
-Gitee:https://gitee.com/jiasas/mashuai-city/
+Game on Microsoft Store
+https://apps.microsoft.com/detail/9pp7nhg8d80f?hl=zh-CN&gl=CN
 
 web Edition(itch): https://jiasas888.itch.io/mashuai-farm-2-web
 
